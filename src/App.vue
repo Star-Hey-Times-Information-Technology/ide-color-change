@@ -187,10 +187,10 @@ onMounted(() => {
         </Button>
         <Button 
             @click="restore" 
-            class="w-full !rounded-sm !bg-[var(--vscode-button-secondaryBackground)] hover:!bg-[var(--vscode-button-secondaryHoverBackground)] !text-[var(--vscode-button-secondaryForeground)] !border-none py-2 flex items-center justify-center gap-2 text-xs font-medium"
+            class="w-full !rounded-sm !bg-[var(--vscode-button-secondaryBackground)] hover:!bg-[var(--vscode-button-secondaryHoverBackground)] !text-[var(--vscode-button-secondaryForeground)] !border-none py-1.5 flex items-center justify-center gap-2 text-xs font-semibold transition-all active:scale-95"
             :disabled="!selectedProject"
         >
-            <RotateCcw class="w-3.5 h-3.5" />
+            <RotateCcw class="w-3 h-3" />
             <span>恢复默认</span>
         </Button>
     </div>
