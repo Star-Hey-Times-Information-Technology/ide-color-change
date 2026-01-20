@@ -1,0 +1,54 @@
+{
+    "name": "zcolor",
+    "displayName": "ZColor",
+    "description": "Immersive Theme Customizer for IDE",
+    "version": "0.1.0",
+    "publisher": "antigravity",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": [
+        "Themes",
+        "Other"
+    ],
+    "activationEvents": [
+        "onView:zcolor.view"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "zcolor-container",
+                    "title": "ZColor",
+                    "icon": "media/icon.svg"
+                }
+            ]
+        },
+        "views": {
+            "zcolor-container": [
+                {
+                    "id": "zcolor.view",
+                    "name": "ZColor Themes",
+                    "type": "webview"
+                }
+            ]
+        },
+        "commands": [
+            {
+                "command": "zcolor.refresh",
+                "title": "Refresh ZColor"
+            }
+        ]
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./"
+    },
+    "devDependencies": {
+        "@types/vscode": "^1.74.0",
+        "@types/node": "^16.11.7",
+        "typescript": "^4.9.3"
+    }
+}
